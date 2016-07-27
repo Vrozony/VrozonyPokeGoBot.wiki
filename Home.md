@@ -1,1 +1,1 @@
-$git clone https://github.com/NecronomiconCoding/NecroBot.wiki.git
+$ git clone https://github.com/NecronomiconCoding/NecroBot.wiki.git
